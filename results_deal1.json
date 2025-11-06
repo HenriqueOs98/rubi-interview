@@ -1,0 +1,132 @@
+{
+  "target_deal": {
+    "deal_id": 1,
+    "company_name": "5Power Solutions"
+  },
+  "matches": [
+    {
+      "rank": 1,
+      "deal_id": 6,
+      "company_name": "ProEH Environmental",
+      "overall_score": 0.7321374266946413,
+      "component_scores": {
+        "industry": 0.2,
+        "financial": 0.8988633360362652,
+        "operational": 0.9011510934062276,
+        "market": 0.8816547146834421,
+        "business_model": 1.0
+      },
+      "explanations": [
+        "Different industries: Electrical Contracting vs Environmental Services",
+        "Similar revenue scale: $48.5M vs $38.0M",
+        "Similar EBITDA margins: 20.0% vs 22.0%",
+        "Similar growth rates: 18.0% vs 20.0%",
+        "Similar company size: 285 vs 195 employees",
+        "Similar customer concentration: 12.0% vs 11.0%",
+        "Similar recurring revenue: 65.0% vs 60.0%",
+        "Similar market size: $850M vs $1800M TAM",
+        "Similar market growth: 12.0% vs 11.0%",
+        "Same competitive position: regional market leader",
+        "Same business type: B2B",
+        "Same revenue model: Service",
+        "Same geographic reach: Regional"
+      ]
+    },
+    {
+      "rank": 2,
+      "deal_id": 4,
+      "company_name": "Giant Contracting LLC",
+      "overall_score": 0.6757690574555836,
+      "component_scores": {
+        "industry": 0.6,
+        "financial": 0.6806851280741659,
+        "operational": 0.7286127021193055,
+        "market": 0.7722731907298175,
+        "business_model": 0.6000000000000001
+      },
+      "explanations": [
+        "Related industries: Electrical Contracting and General Contracting",
+        "Similar revenue scale: $48.5M vs $95.0M",
+        "Similar growth rates: 18.0% vs 15.0%",
+        "Similar company size: 285 vs 380 employees",
+        "Similar market growth: 12.0% vs 9.0%",
+        "Same competitive position: regional market leader",
+        "Same business type: B2B",
+        "Same geographic reach: Regional"
+      ]
+    },
+    {
+      "rank": 3,
+      "deal_id": 2,
+      "company_name": "GreenTeam Services",
+      "overall_score": 0.6550334622171563,
+      "component_scores": {
+        "industry": 0.2,
+        "financial": 0.9358715489596777,
+        "operational": 0.7775387055327201,
+        "market": 0.7250950428180597,
+        "business_model": 0.6000000000000001
+      },
+      "explanations": [
+        "Different industries: Electrical Contracting vs Facilities Management",
+        "Similar revenue scale: $48.5M vs $62.0M",
+        "Similar EBITDA margins: 20.0% vs 20.0%",
+        "Similar growth rates: 18.0% vs 22.0%",
+        "Similar company size: 285 vs 420 employees",
+        "Similar recurring revenue: 65.0% vs 85.0%",
+        "Similar market size: $850M vs $1200M TAM",
+        "Same business type: B2B",
+        "Same geographic reach: Regional"
+      ]
+    },
+    {
+      "rank": 4,
+      "deal_id": 10,
+      "company_name": "Innovis Security Systems",
+      "overall_score": 0.6436754642866863,
+      "component_scores": {
+        "industry": 0.2,
+        "financial": 0.8679189997680586,
+        "operational": 0.7396969056495799,
+        "market": 0.8357358881756847,
+        "business_model": 0.6000000000000001
+      },
+      "explanations": [
+        "Different industries: Electrical Contracting vs Security Services",
+        "Similar revenue scale: $48.5M vs $35.0M",
+        "Similar EBITDA margins: 20.0% vs 22.0%",
+        "Similar growth rates: 18.0% vs 19.0%",
+        "Similar company size: 285 vs 165 employees",
+        "Similar recurring revenue: 65.0% vs 82.0%",
+        "Similar market growth: 12.0% vs 13.0%",
+        "Same competitive position: regional market leader",
+        "Same business type: B2B",
+        "Same geographic reach: Regional"
+      ]
+    },
+    {
+      "rank": 5,
+      "deal_id": 8,
+      "company_name": "iLume Lighting Solutions",
+      "overall_score": 0.6347474209175399,
+      "component_scores": {
+        "industry": 0.2,
+        "financial": 0.9090073871382105,
+        "operational": 0.8249929034034329,
+        "market": 0.7136441606359345,
+        "business_model": 0.4
+      },
+      "explanations": [
+        "Different industries: Electrical Contracting vs Manufacturing",
+        "Similar revenue scale: $48.5M vs $42.0M",
+        "Similar EBITDA margins: 20.0% vs 18.0%",
+        "Similar growth rates: 18.0% vs 16.0%",
+        "Similar company size: 285 vs 210 employees",
+        "Similar customer concentration: 12.0% vs 10.0%",
+        "Similar market size: $850M vs $2800M TAM",
+        "Similar market growth: 12.0% vs 10.0%",
+        "Same business type: B2B"
+      ]
+    }
+  ]
+}

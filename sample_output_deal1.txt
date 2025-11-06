@@ -1,0 +1,208 @@
+
+Searching for top 3 similar deals...
+
+================================================================================
+TARGET DEAL
+
+================================================================================
+Company: 5Power Solutions
+Deal ID: 1
+================================================================================
+
+Industry: Electrical Contracting
+
+Financials:
+  Revenue:      $48.5M
+  EBITDA:       $9.7M
+  EBITDA Margin: 20.0%
+  Growth Rate:   18.0%
+
+Operational Metrics:
+  Employees:     285
+  Customers:     145
+  Top Customer:  12.0%
+  Recurring Rev: 65.0%
+
+Market Information:
+  TAM:           $850.0M
+  Market Growth: 12.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Service
+
+Geography:
+  Location:      Dallas, TX
+  Reach:         Regional
+
+================================================================================
+TOP 3 MOST SIMILAR DEALS
+================================================================================
+
+################################################################################
+MATCH #1: ProEH Environmental
+Overall Similarity Score: 73.21%
+################################################################################
+
+Similarity Breakdown:
+  Industry:       20.00% (weight: 25%)
+  Financial:      89.89% (weight: 30%)
+  Operational:    90.12% (weight: 20%)
+  Market:         88.17% (weight: 15%)
+  Business Model: 100.00% (weight: 10%)
+
+Why This Deal Matches:
+  • Different industries: Electrical Contracting vs Environmental Services
+  • Similar revenue scale: $48.5M vs $38.0M
+  • Similar EBITDA margins: 20.0% vs 22.0%
+  • Similar growth rates: 18.0% vs 20.0%
+  • Similar company size: 285 vs 195 employees
+  • Similar customer concentration: 12.0% vs 11.0%
+  • Similar recurring revenue: 65.0% vs 60.0%
+  • Similar market size: $850M vs $1800M TAM
+  • Similar market growth: 12.0% vs 11.0%
+  • Same competitive position: regional market leader
+  • Same business type: B2B
+  • Same revenue model: Service
+  • Same geographic reach: Regional
+
+================================================================================
+Company: ProEH Environmental
+Deal ID: 6
+================================================================================
+
+Industry: Environmental Services
+
+Financials:
+  Revenue:      $38.0M
+  EBITDA:       $8.4M
+  EBITDA Margin: 22.0%
+  Growth Rate:   20.0%
+
+Operational Metrics:
+  Employees:     195
+  Customers:     220
+  Top Customer:  11.0%
+  Recurring Rev: 60.0%
+
+Market Information:
+  TAM:           $1800.0M
+  Market Growth: 11.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Service
+
+Geography:
+  Location:      Denver, CO
+  Reach:         Regional
+
+################################################################################
+MATCH #2: Giant Contracting LLC
+Overall Similarity Score: 67.58%
+################################################################################
+
+Similarity Breakdown:
+  Industry:       60.00% (weight: 25%)
+  Financial:      68.07% (weight: 30%)
+  Operational:    72.86% (weight: 20%)
+  Market:         77.23% (weight: 15%)
+  Business Model: 60.00% (weight: 10%)
+
+Why This Deal Matches:
+  • Related industries: Electrical Contracting and General Contracting
+  • Similar revenue scale: $48.5M vs $95.0M
+  • Similar growth rates: 18.0% vs 15.0%
+  • Similar company size: 285 vs 380 employees
+  • Similar market growth: 12.0% vs 9.0%
+  • Same competitive position: regional market leader
+  • Same business type: B2B
+  • Same geographic reach: Regional
+
+================================================================================
+Company: Giant Contracting LLC
+Deal ID: 4
+================================================================================
+
+Industry: General Contracting
+
+Financials:
+  Revenue:      $95.0M
+  EBITDA:       $11.4M
+  EBITDA Margin: 12.0%
+  Growth Rate:   15.0%
+
+Operational Metrics:
+  Employees:     380
+  Customers:     65
+  Top Customer:  18.0%
+  Recurring Rev: 35.0%
+
+Market Information:
+  TAM:           $3200.0M
+  Market Growth: 9.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Project
+
+Geography:
+  Location:      Phoenix, AZ
+  Reach:         Regional
+
+################################################################################
+MATCH #3: GreenTeam Services
+Overall Similarity Score: 65.50%
+################################################################################
+
+Similarity Breakdown:
+  Industry:       20.00% (weight: 25%)
+  Financial:      93.59% (weight: 30%)
+  Operational:    77.75% (weight: 20%)
+  Market:         72.51% (weight: 15%)
+  Business Model: 60.00% (weight: 10%)
+
+Why This Deal Matches:
+  • Different industries: Electrical Contracting vs Facilities Management
+  • Similar revenue scale: $48.5M vs $62.0M
+  • Similar EBITDA margins: 20.0% vs 20.0%
+  • Similar growth rates: 18.0% vs 22.0%
+  • Similar company size: 285 vs 420 employees
+  • Similar recurring revenue: 65.0% vs 85.0%
+  • Similar market size: $850M vs $1200M TAM
+  • Same business type: B2B
+  • Same geographic reach: Regional
+
+================================================================================
+Company: GreenTeam Services
+Deal ID: 2
+================================================================================
+
+Industry: Facilities Management
+
+Financials:
+  Revenue:      $62.0M
+  EBITDA:       $12.4M
+  EBITDA Margin: 20.0%
+  Growth Rate:   22.0%
+
+Operational Metrics:
+  Employees:     420
+  Customers:     185
+  Top Customer:  8.0%
+  Recurring Rev: 85.0%
+
+Market Information:
+  TAM:           $1200.0M
+  Market Growth: 8.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Subscription
+
+Geography:
+  Location:      Atlanta, GA
+  Reach:         Regional
+
+================================================================================
+
