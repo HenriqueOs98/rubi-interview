@@ -1,0 +1,200 @@
+
+Searching for top 3 similar deals...
+
+================================================================================
+TARGET DEAL
+
+================================================================================
+Company: AIHardTech Solutions
+Deal ID: 7
+================================================================================
+
+Industry: Software
+
+Financials:
+  Revenue:      $18.5M
+  EBITDA:       $5.5M
+  EBITDA Margin: 30.0%
+  Growth Rate:   45.0%
+
+Operational Metrics:
+  Employees:     68
+  Customers:     142
+  Top Customer:  13.0%
+  Recurring Rev: 88.0%
+
+Market Information:
+  TAM:           $6500.0M
+  Market Growth: 35.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Subscription
+
+Geography:
+  Location:      San Francisco, CA
+  Reach:         National
+
+================================================================================
+TOP 3 MOST SIMILAR DEALS
+================================================================================
+
+################################################################################
+MATCH #1: Agile Services Group
+Overall Similarity Score: 61.19%
+################################################################################
+
+Similarity Breakdown:
+  Industry:       20.00% (weight: 25%)
+  Financial:      75.60% (weight: 30%)
+  Operational:    84.25% (weight: 20%)
+  Market:         57.72% (weight: 15%)
+  Business Model: 80.00% (weight: 10%)
+
+Why This Deal Matches:
+  • Different industries: Software vs IT Services
+  • Similar revenue scale: $18.5M vs $28.5M
+  • Similar EBITDA margins: 30.0% vs 25.0%
+  • Similar company size: 68 vs 125 employees
+  • Similar customer concentration: 13.0% vs 15.0%
+  • Similar recurring revenue: 88.0% vs 78.0%
+  • Similar market size: $6500M vs $2500M TAM
+  • Same business type: B2B
+  • Same revenue model: Subscription
+
+================================================================================
+Company: Agile Services Group
+Deal ID: 3
+================================================================================
+
+Industry: IT Services
+
+Financials:
+  Revenue:      $28.5M
+  EBITDA:       $7.1M
+  EBITDA Margin: 25.0%
+  Growth Rate:   25.0%
+
+Operational Metrics:
+  Employees:     125
+  Customers:     95
+  Top Customer:  15.0%
+  Recurring Rev: 78.0%
+
+Market Information:
+  TAM:           $2500.0M
+  Market Growth: 15.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Subscription
+
+Geography:
+  Location:      Austin, TX
+  Reach:         Regional
+
+################################################################################
+MATCH #2: Innovis Security Systems
+Overall Similarity Score: 51.70%
+################################################################################
+
+Similarity Breakdown:
+  Industry:       20.00% (weight: 25%)
+  Financial:      68.48% (weight: 30%)
+  Operational:    74.23% (weight: 20%)
+  Market:         48.74% (weight: 15%)
+  Business Model: 40.00% (weight: 10%)
+
+Why This Deal Matches:
+  • Different industries: Software vs Security Services
+  • Similar revenue scale: $18.5M vs $35.0M
+  • Similar EBITDA margins: 30.0% vs 22.0%
+  • Similar recurring revenue: 88.0% vs 82.0%
+  • Similar market size: $6500M vs $3500M TAM
+  • Same business type: B2B
+
+================================================================================
+Company: Innovis Security Systems
+Deal ID: 10
+================================================================================
+
+Industry: Security Services
+
+Financials:
+  Revenue:      $35.0M
+  EBITDA:       $7.7M
+  EBITDA Margin: 22.0%
+  Growth Rate:   19.0%
+
+Operational Metrics:
+  Employees:     165
+  Customers:     425
+  Top Customer:  7.0%
+  Recurring Rev: 82.0%
+
+Market Information:
+  TAM:           $3500.0M
+  Market Growth: 13.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Mixed
+
+Geography:
+  Location:      Seattle, WA
+  Reach:         Regional
+
+################################################################################
+MATCH #3: Midland Healthcare Solutions
+Overall Similarity Score: 51.01%
+################################################################################
+
+Similarity Breakdown:
+  Industry:       20.00% (weight: 25%)
+  Financial:      51.88% (weight: 30%)
+  Operational:    79.87% (weight: 20%)
+  Market:         56.49% (weight: 15%)
+  Business Model: 60.00% (weight: 10%)
+
+Why This Deal Matches:
+  • Different industries: Software vs Healthcare Services
+  • Different revenue scale: $18.5M vs $72.0M
+  • Similar company size: 68 vs 85 employees
+  • Similar recurring revenue: 88.0% vs 70.0%
+  • Similar market size: $6500M vs $4500M TAM
+  • Same business type: B2B
+  • Same geographic reach: National
+
+================================================================================
+Company: Midland Healthcare Solutions
+Deal ID: 5
+================================================================================
+
+Industry: Healthcare Services
+
+Financials:
+  Revenue:      $72.0M
+  EBITDA:       $10.8M
+  EBITDA Margin: 15.0%
+  Growth Rate:   28.0%
+
+Operational Metrics:
+  Employees:     85
+  Customers:     320
+  Top Customer:  9.0%
+  Recurring Rev: 70.0%
+
+Market Information:
+  TAM:           $4500.0M
+  Market Growth: 18.0%
+
+Business Model:
+  Type:          B2B
+  Revenue Model: Transaction
+
+Geography:
+  Location:      Chicago, IL
+  Reach:         National
+
+================================================================================
+
